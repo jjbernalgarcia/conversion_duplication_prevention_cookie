@@ -1,0 +1,6 @@
+<script>
+(function() {
+  // Create a session cookie (no expiration specified = session cookie)
+  document.cookie = "conversion_gtm=true; path=/; SameSite=Lax";
+})();
+</script>
